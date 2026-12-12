@@ -316,7 +316,7 @@ globalThis.controller = {
     NEAR = flanks.length ? flanks[0] : CENTRE;
     FAR = flanks.length > 1 ? flanks[1] : NEAR;
     FIELDS = OBJS.map(o => buildField(discSeeds(tileOf(o.x), tileOf(o.y), Math.max(1.5, o.radius / FP * 0.8))));
-    SPAWN_FIELD = buildField(discSeeds(tileOf(OWN_SPAWN[0]), tileOf(OWN_SPAWN[1]), 2));
+    SPAWN_FIELD = null; // retreats steer direct; saves a quarter of the hello() budget
     // roles in draft order: first APC takes centre, second the far flank
     const counts = {};
     for (const u of h.units || []) {

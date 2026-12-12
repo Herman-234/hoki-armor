@@ -15,15 +15,15 @@
 
 ## Local test results (first-hand)
 
-Tested with the official SDK (`local-test.mjs`, rules s3.0.0, 10 seeds, both sides = 80 games):
+Tested with the official SDK (`local-test.mjs --rules s3`, 20 seeds, both sides = 160 games):
 
 ```
-games 80  W-L-D 49-31-0  win rate 61.3%
-  vs brawler  8-12-0
-  vs holder   11-9-0
-  vs random   17-3-0
-  vs hunter   13-7-0
-replays verified 80/80, tick errors 0
+games 160  W-L-D 140-20-0  win rate 87.5%
+  vs brawler  35-5-0
+  vs holder   33-7-0
+  vs random   40-0-0
+  vs hunter   32-8-0
+replays verified 160/160, tick errors 0, blocked-by-building 2.3% of hull-ticks
 ```
 
 Upload smoke test (s3.0.1): survived nature, city and bridge maps, 0 failures/timeouts/exceptions.
